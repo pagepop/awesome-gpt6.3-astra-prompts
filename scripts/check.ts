@@ -8,7 +8,8 @@ import { renderFiles, destination } from './render.ts';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const data = validateData(JSON.parse(await readFile(join(root, 'data/cases.json'), 'utf8')));
-const expected = renderFiles(data);
+const references = validateData(JSON.parse(await readFile(new URL('../data/reference-projects.json', import.meta.url), 'utf8')));
+const expected = renderFiles(data, references);
 for (const [name, content] of expected) {
   assert.equal(await readFile(join(root, name), 'utf8'), content, `${name} is stale; run npm run generate`);
   // Original prompt code blocks are reference content, not navigation controls.
@@ -38,7 +39,7 @@ for (const entry of data.cases) {
   assert(document.includes(`[Watch](${destination(entry, 'en-US', 'prompt-preview')})`), `${entry.slug}: Watch must open its own case page`);
 }
 const prompts = (await readdir(join(root, 'prompts'))).sort();
-assert.deepEqual(prompts, data.cases.map(entry => `${entry.slug}.md`).sort(), 'Unexpected or missing prompt files');
+assert.deepEqual(prompts, [...data.cases, ...references.cases].map(entry => `${entry.slug}.md`).sort(), 'Unexpected or missing prompt files');
 const readmes = (await readdir(root)).filter(name => /^README.*\.md$/.test(name)).sort();
 assert.deepEqual(readmes, [...expected.keys()].filter(name => name.startsWith('README')).sort(), 'Unexpected or missing README indexes');
 async function assertNoMedia(directory: string): Promise<void> {

@@ -20,7 +20,7 @@ npm ci
 npm run validate
 ```
 
-`data/cases.json` is the only case-data input for generated documents. It contains public metadata, prompts, production CDN links or explicitly reviewed source-project links, author/source attribution, and localized metadata. Locale website URLs are canonical in the data; generated website links add GitHub referral UTM parameters. To update public data directly, preserve its strict schema, then regenerate:
+`data/cases.json` supplies the localized indexes and published examples. Keep earlier source-only projects in `data/reference-projects.json` to preserve their prompt links outside the main collection. It contains public metadata, prompts, production CDN links or explicitly reviewed source-project links, author/source attribution, and localized metadata. Locale website URLs are canonical in the data; generated website links add GitHub referral UTM parameters. To update public data directly, preserve its strict schema, then regenerate:
 
 ```sh
 npm run generate

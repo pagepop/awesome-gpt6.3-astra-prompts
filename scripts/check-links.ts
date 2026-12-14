@@ -2,10 +2,11 @@ import { readFile } from 'node:fs/promises';
 import { LOCALES, categoryUrl, topicUrl, validateData } from './catalog.ts';
 
 const data = validateData(JSON.parse(await readFile(new URL('../data/cases.json', import.meta.url), 'utf8')));
+const references = validateData(JSON.parse(await readFile(new URL('../data/reference-projects.json', import.meta.url), 'utf8')));
 const urls = [...new Set([
-    ...LOCALES.map(categoryUrl),
+  ...LOCALES.map(categoryUrl),
   ...(data.cases.some(entry => !entry.sourceOnly) ? LOCALES.map(topicUrl) : []),
-  ...data.cases.flatMap(entry => [entry.coverUrl, entry.videoUrl, ...(entry.sourceOnly ? [entry.source.url] : LOCALES.map(locale => entry.locales[locale].detailUrl))]),
+  ...[...data.cases, ...references.cases].flatMap(entry => [entry.coverUrl, entry.videoUrl, ...(entry.sourceOnly ? [entry.source.url] : LOCALES.map(locale => entry.locales[locale].detailUrl))]),
 ])];
 let cursor = 0;
 const failures: string[] = [];

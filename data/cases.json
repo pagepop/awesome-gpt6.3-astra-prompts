@@ -6,214 +6,1681 @@
   },
   "cases": [
     {
-      "slug": "astra63-unbuilt-empires",
-      "title": "Unbuilt Empires · Three worlds in 30 seconds",
-      "description": "A city hoists a sun, a whale passes a sea gate and a procession crosses a snowy pass. Three Blender scenes share a golden motif.",
-      "prompt": "Write a Blender Python sequence at 24 fps in three ten-second acts. Crane up with a brass sun above a market, glide behind a rowboat through a sea gate as a whale surfaces, then follow a torch up a snowy pass. Match-cut the sun, the reflection in the whale’s eye and a gold disc. Build procedural materials and a separate sound cue for each transition. Deliver editable scenes and a 720-frame preview.",
+      "slug": "astra63-sunflower-ride",
+      "title": "GPT-6.3 Astra · Cycling through sunflowers",
+      "description": "A cyclist follows the lake past windmills toward a floating castle.",
+      "prompt": "Build a browser ride through a field of sunflowers. Follow the bicycle along the lake, keeping a floating castle in view. Tie the movement of the wheels and cape to the speed.",
       "promptKind": "pagepop-recreation",
-      "sourceOnly": true,
-      "videoUrl": "https://github.com/ashlikesai/unbuilt-empires/releases/download/v1.0.0/Unbuilt-Empires.mp4",
-      "coverUrl": "https://raw.githubusercontent.com/ashlikesai/unbuilt-empires/main/assets/preview-02-white-guest.jpg",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/ef/ef247698a4097104670257f664aafa04642467fbdd124fac0899b71e4c1daac0.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/62/62fc92add101b366dfe7c93048f227aef6eb366e0824542bb96d5a1ce1eed410.jpg",
       "source": {
-        "url": "https://github.com/ashlikesai/unbuilt-empires",
-        "authorName": "ashlikesai",
-        "authorUrl": "https://github.com/ashlikesai"
+        "url": "https://x.com/TokenGremlin/status/2131553197080576035",
+        "authorName": "Token Gremlin",
+        "authorUrl": "https://x.com/TokenGremlin"
       },
       "locales": {
         "en-US": {
-          "title": "Unbuilt Empires · Three worlds in 30 seconds",
-          "description": "A city hoists a sun, a whale passes a sea gate and a procession crosses a snowy pass. Three Blender scenes share a golden motif.",
-          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-unbuilt-empires",
+          "title": "GPT-6.3 Astra · Cycling through sunflowers",
+          "description": "A cyclist follows the lake past windmills toward a floating castle.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-sunflower-ride",
           "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
         },
         "zh-CN": {
-          "title": "未建成的帝国 · 三十秒穿越三座世界",
-          "description": "市集上空升起太阳，鲸从水门旁游过，队伍踏上雪岭。三段 Blender 动画用金色圆形串起。",
-          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-unbuilt-empires",
+          "title": "GPT-6.3 Astra｜骑车穿过向日葵花海",
+          "description": "从风车、湖边骑向浮空城堡。作者称整个世界装进一个不到 15 MB 的 HTML 文件，无外部素材。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-sunflower-ride",
           "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
         },
         "zh-TW": {
-          "title": "未建成的帝國 · 三十秒穿越三個世界",
-          "description": "市集上空升起太陽，鯨游過水門，隊伍踏上雪嶺。三段 Blender 動畫以金色圓形串聯。",
-          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-unbuilt-empires",
+          "title": "GPT-6.3 Astra｜騎車穿過向日葵花海",
+          "description": "從風車、湖邊騎向浮空城堡。作者稱整個世界裝進一個不到 15 MB 的 HTML 檔案，無外部素材。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-sunflower-ride",
           "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
         },
         "ja-JP": {
-          "title": "未完の帝国 · 30秒で巡る三つの世界",
-          "description": "市場に昇る太陽、水門を横切る鯨、雪の峠の行列。金色の円が Blender の三幕をつなぐ。",
-          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-unbuilt-empires",
+          "title": "GPT-6.3 Astra｜ひまわり畑を自転車で走る",
+          "description": "Token Gremlin による「ひまわり畑を自転車で走る」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-sunflower-ride",
           "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
         },
         "ko-KR": {
-          "title": "미완의 제국 · 30초에 담은 세 세계",
-          "description": "시장 위로 떠오르는 태양, 수문을 지나는 고래, 눈길의 행렬을 금빛 원으로 연결한 Blender 단편.",
-          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-unbuilt-empires",
+          "title": "GPT-6.3 Astra · 해바라기밭 자전거 여행",
+          "description": "Token Gremlin의 「해바라기밭 자전거 여행」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-sunflower-ride",
           "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
         },
         "es-ES": {
-          "title": "Imperios imaginarios · Tres mundos en 30 segundos",
-          "description": "Una ciudad eleva un sol, una ballena cruza una compuerta y una comitiva sube un puerto nevado. Un círculo dorado une las escenas de Blender.",
-          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-unbuilt-empires",
+          "title": "GPT-6.3 Astra · En bici entre girasoles",
+          "description": "«En bici entre girasoles», de Token Gremlin. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-sunflower-ride",
           "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
         },
         "fr-FR": {
-          "title": "Empires imaginaires · Trois mondes en 30 secondes",
-          "description": "Une ville hisse un soleil, une baleine franchit une écluse et un cortège gravit un col enneigé. Un cercle doré relie les trois scènes Blender.",
-          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-unbuilt-empires",
+          "title": "GPT-6.3 Astra · À vélo parmi les tournesols",
+          "description": "« À vélo parmi les tournesols » par Token Gremlin. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-sunflower-ride",
           "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
         },
         "de-DE": {
-          "title": "Ungebaute Reiche · Drei Welten in 30 Sekunden",
-          "description": "Eine Stadt hebt die Sonne, ein Wal passiert ein Tor und ein Zug überquert einen Schneepass. Ein goldener Kreis verbindet drei Blender-Szenen.",
-          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-unbuilt-empires",
+          "title": "GPT-6.3 Astra · Mit dem Rad durch Sonnenblumen",
+          "description": "„Mit dem Rad durch Sonnenblumen“ von Token Gremlin. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-sunflower-ride",
           "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
         },
         "pt-BR": {
-          "title": "Impérios imaginários · Três mundos em 30 segundos",
-          "description": "Uma cidade ergue o sol, uma baleia atravessa uma comporta e uma comitiva sobe a serra nevada. Um círculo dourado une as cenas do Blender.",
-          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-unbuilt-empires",
+          "title": "GPT-6.3 Astra · De bicicleta entre girassóis",
+          "description": "“De bicicleta entre girassóis”, de Token Gremlin. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-sunflower-ride",
           "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
         }
       }
     },
     {
-      "slug": "astra63-from-brief-to-video",
-      "title": "From Brief to Video · Editable type in motion",
-      "description": "Three title cards share a ten-second timeline. A small timing edit changes the cut without redrawing the artwork.",
-      "prompt": "Create a silent ten-second title sequence at 1280 × 720 and 30 fps. Draw “Write” stroke by stroke for three seconds, bounce a small shape across “Animate” for four, then turn it into a play icon beside “Export” for three. Store text, duration and motion in editable JSON. Render the MP4 locally and check the cuts at 3 and 7 seconds.",
+      "slug": "astra63-orbital-machines",
+      "title": "GPT-6.3 Astra · Machines in orbit",
+      "description": "A close look at the moving parts of a spacecraft opens onto a much larger world.",
+      "prompt": "Start close to a spinning mechanical ring. Track along the pipes, then pull back to reveal the ship against a planet. Let the running lights show its scale.",
       "promptKind": "pagepop-recreation",
-      "sourceOnly": true,
-      "videoUrl": "https://raw.githubusercontent.com/AltanEsmer/Video-Gen/main/examples/from-brief-to-video.mp4",
-      "coverUrl": "https://raw.githubusercontent.com/AltanEsmer/Video-Gen/main/examples/first-cut.jpg",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/d7/d7dbdb0c4a3f6a98ae59cbb6e56c06a943465995b9d491b6dbd603a4bb1835e4.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/0f/0f8914484aa40c747d4f478a85bfd3a586f1e5420738b68a02eae881af132123.jpg",
       "source": {
-        "url": "https://github.com/AltanEsmer/Video-Gen",
-        "authorName": "Altan Esmer",
-        "authorUrl": "https://github.com/AltanEsmer"
+        "url": "https://x.com/davis7/status/2131482130106773628",
+        "authorName": "Ben Davis",
+        "authorUrl": "https://x.com/davis7"
       },
       "locales": {
         "en-US": {
-          "title": "From Brief to Video · Editable type in motion",
-          "description": "Three title cards share a ten-second timeline. A small timing edit changes the cut without redrawing the artwork.",
-          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-from-brief-to-video",
+          "title": "GPT-6.3 Astra · Machines in orbit",
+          "description": "A close look at the moving parts of a spacecraft opens onto a much larger world.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-orbital-machines",
           "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
         },
         "zh-CN": {
-          "title": "从文案到视频 · 可编辑的文字动效",
-          "description": "三张标题卡共用一条十秒时间轴。修改时长即可调整剪辑节奏，图形无需重绘。",
-          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-from-brief-to-video",
+          "title": "GPT-6.3 Astra｜太空机械与飞船概念片",
+          "description": "从大型机械结构开始，铺开一个科幻世界。首条视频长 2 分 52 秒，适合看长镜头的空间层次。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-orbital-machines",
           "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
         },
         "zh-TW": {
-          "title": "從文案到影片 · 可編輯的文字動態",
-          "description": "三張標題卡共用十秒時間軸。修改秒數就能調整剪接節奏，無須重畫圖形。",
-          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-from-brief-to-video",
+          "title": "GPT-6.3 Astra｜太空機械與飛船概念片",
+          "description": "從大型機械結構開始，鋪開一個科幻世界。首條影片長 2 分 52 秒，適合看長鏡頭的空間層次。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-orbital-machines",
           "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
         },
         "ja-JP": {
-          "title": "文章から映像へ · 編集できる文字の動き",
-          "description": "10秒のタイムラインに三つのタイトルを配置。図形を描き直さずに秒数でテンポを調整する。",
-          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-from-brief-to-video",
+          "title": "GPT-6.3 Astra｜軌道上の巨大な機械",
+          "description": "Ben Davis による「軌道上の巨大な機械」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-orbital-machines",
           "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
         },
         "ko-KR": {
-          "title": "기획에서 영상까지 · 편집 가능한 글자 모션",
-          "description": "10초 타임라인에 제목 세 개를 배치해 그림을 다시 그리지 않고 시간만 바꿔 리듬을 조절한다.",
-          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-from-brief-to-video",
+          "title": "GPT-6.3 Astra · 궤도 위 거대한 기계",
+          "description": "Ben Davis의 「궤도 위 거대한 기계」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-orbital-machines",
           "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
         },
         "es-ES": {
-          "title": "Del texto al vídeo · Tipografía en movimiento",
-          "description": "Tres títulos comparten diez segundos de animación. Ajustar la duración cambia el ritmo sin redibujar las formas.",
-          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-from-brief-to-video",
+          "title": "GPT-6.3 Astra · Máquinas en órbita",
+          "description": "«Máquinas en órbita», de Ben Davis. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-orbital-machines",
           "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
         },
         "fr-FR": {
-          "title": "Du texte à la vidéo · Titres en mouvement",
-          "description": "Trois titres se partagent dix secondes. Le réglage des durées suffit pour changer le rythme sans redessiner les formes.",
-          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-from-brief-to-video",
+          "title": "GPT-6.3 Astra · Mécanismes en orbite",
+          "description": "« Mécanismes en orbite » par Ben Davis. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-orbital-machines",
           "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
         },
         "de-DE": {
-          "title": "Vom Text zum Video · Bewegte Schrift",
-          "description": "Drei Titel auf einer zehnsekündigen Zeitleiste. Ihre Dauer lässt sich ändern, ohne die Formen neu zu zeichnen.",
-          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-from-brief-to-video",
+          "title": "GPT-6.3 Astra · Maschinen im Orbit",
+          "description": "„Maschinen im Orbit“ von Ben Davis. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-orbital-machines",
           "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
         },
         "pt-BR": {
-          "title": "Do texto ao vídeo · Tipografia em movimento",
-          "description": "Três títulos dividem dez segundos de animação. Mudar a duração altera o ritmo sem redesenhar as formas.",
-          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-from-brief-to-video",
+          "title": "GPT-6.3 Astra · Máquinas em órbita",
+          "description": "“Máquinas em órbita”, de Ben Davis. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-orbital-machines",
           "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
         }
       }
     },
     {
-      "slug": "astra63-end-of-the-corridor",
-      "title": "The End of the Corridor · A silent scare",
-      "description": "A continuous ten-second shot uses mist and failing lights to hide a figure. A sudden close-up of an eye breaks the rhythm. Contains a jump scare.",
-      "prompt": "Code one ten-second 3D tracking shot through a deserted corridor. Keep the lens fixed as lights go out one by one in the mist. Reveal a distant silhouette for a moment, pause in darkness, then fill the frame with a single eye. Render a silent 1080p preview. Check that the figure stays hidden until the intended reveal.",
+      "slug": "astra63-qingming-riverside",
+      "title": "GPT-6.3 Astra · A journey through a Song dynasty scroll",
+      "description": "The river and market of Along the River During the Qingming Festival become a navigable town.",
+      "prompt": "Start in a wooden boat. Glide under a bridge into a busy market inspired by the Qingming scroll. Animate the crowd, boats and water independently in muted ink colors.",
       "promptKind": "pagepop-recreation",
-      "sourceOnly": true,
-      "videoUrl": "https://raw.githubusercontent.com/noircpu/astra-ghost-corridor/release/media/ghost-corridor_silent.mp4",
-      "coverUrl": "https://raw.githubusercontent.com/noircpu/astra-ghost-corridor/release/media/contact-sheet.png",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/c2/c2a9b13391385ff3babe4b9b4524458f2eca05906f550095ebbc65b7a4969850.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/ce/ce71e72feeb6b1f5b29731f55148c14ab78813ef8033e435130276d3fdd69fce.jpg",
       "source": {
-        "url": "https://github.com/noircpu/astra-ghost-corridor",
-        "authorName": "noircpu",
-        "authorUrl": "https://github.com/noircpu"
+        "url": "https://x.com/Khazix0918/status/2131535183144996911",
+        "authorName": "数字生命卡兹克",
+        "authorUrl": "https://x.com/Khazix0918"
       },
       "locales": {
         "en-US": {
-          "title": "The End of the Corridor · A silent scare",
-          "description": "A continuous ten-second shot uses mist and failing lights to hide a figure. A sudden close-up of an eye breaks the rhythm. Contains a jump scare.",
-          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-end-of-the-corridor",
+          "title": "GPT-6.3 Astra · A journey through a Song dynasty scroll",
+          "description": "The river and market of Along the River During the Qingming Festival become a navigable town.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-qingming-riverside",
           "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
         },
         "zh-CN": {
-          "title": "走廊尽头 · 无声惊吓镜头",
-          "description": "十秒长镜头里，雾气和逐盏熄灭的灯藏住人影。结尾突然切近眼睛，含突发惊吓画面。",
-          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-end-of-the-corridor",
+          "title": "GPT-6.3 Astra｜《清明上河图》长卷漫游",
+          "description": "把古画中的街市和水岸延伸成可移动视角的世界，作者展示了约一分钟的成果。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-qingming-riverside",
           "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
         },
         "zh-TW": {
-          "title": "走廊盡頭 · 無聲驚嚇鏡頭",
-          "description": "十秒長鏡頭用霧氣和逐盞熄滅的燈光藏住人影。結尾有突然出現的眼睛特寫。",
-          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-end-of-the-corridor",
+          "title": "GPT-6.3 Astra｜《清明上河圖》長卷漫遊",
+          "description": "把古畫中的街市和水岸延伸成可移動視角的世界，作者展示了約一分鐘的成果。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-qingming-riverside",
           "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
         },
         "ja-JP": {
-          "title": "廊下の突き当たり · 無音の恐怖",
-          "description": "霧と消えていく照明で人影を隠す10秒の長回し。突然の目のアップに注意。",
-          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-end-of-the-corridor",
+          "title": "GPT-6.3 Astra｜『清明上河図』の川辺を巡る",
+          "description": "数字生命卡兹克 による「『清明上河図』の川辺を巡る」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-qingming-riverside",
           "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
         },
         "ko-KR": {
-          "title": "복도 끝 · 소리 없는 공포",
-          "description": "안개와 하나씩 꺼지는 조명으로 사람의 윤곽을 숨긴 10초 롱 테이크. 갑자기 눈이 크게 나타난다.",
-          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-end-of-the-corridor",
+          "title": "GPT-6.3 Astra · 청명상하도 속 강변 산책",
+          "description": "数字生命卡兹克의 「청명상하도 속 강변 산책」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-qingming-riverside",
           "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
         },
         "es-ES": {
-          "title": "Al fondo del pasillo · Un susto en silencio",
-          "description": "La niebla y las luces ocultan una silueta en un plano de diez segundos. Advertencia de susto repentino con un ojo en primer plano.",
-          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-end-of-the-corridor",
+          "title": "GPT-6.3 Astra · Un paseo por la dinastía Song",
+          "description": "«Un paseo por la dinastía Song», de 数字生命卡兹克. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-qingming-riverside",
           "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
         },
         "fr-FR": {
-          "title": "Au bout du couloir · Frayeur silencieuse",
-          "description": "La brume et les lampes qui s’éteignent cachent une silhouette pendant ce plan de dix secondes. Attention au gros plan soudain sur un œil.",
-          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-end-of-the-corridor",
+          "title": "GPT-6.3 Astra · Voyage dans un rouleau des Song",
+          "description": "« Voyage dans un rouleau des Song » par 数字生命卡兹克. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-qingming-riverside",
           "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
         },
         "de-DE": {
-          "title": "Am Ende des Flurs · Stummer Schreck",
-          "description": "Nebel und erlöschende Lampen verbergen eine Gestalt in einer zehnsekündigen Einstellung. Achtung, plötzlich erscheint ein Auge in Großaufnahme.",
-          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-end-of-the-corridor",
+          "title": "GPT-6.3 Astra · Ein Spaziergang durch die Song-Zeit",
+          "description": "„Ein Spaziergang durch die Song-Zeit“ von 数字生命卡兹克. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-qingming-riverside",
           "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
         },
         "pt-BR": {
-          "title": "No fim do corredor · Susto em silêncio",
-          "description": "A névoa e as luzes que se apagam escondem uma silhueta neste plano de dez segundos. Atenção ao susto com um olho em primeiro plano.",
-          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-end-of-the-corridor",
+          "title": "GPT-6.3 Astra · Um passeio pela dinastia Song",
+          "description": "“Um passeio pela dinastia Song”, de 数字生命卡兹克. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-qingming-riverside",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-sagrada-familia",
+      "title": "GPT-6.3 Astra · Building the Sagrada Família in 144 years",
+      "description": "A construction time-lapse traces the basilica from its foundations to its towers.",
+      "prompt": "Use historical plans and photographs to animate construction from a fixed viewpoint. Show each year and distinguish inferred stages from documented ones.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/7f/7f2e707c188701c5d6863a61bbe2fc1f782af0b13c2ee6dc1f2bd85b36ee60a9.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/6c/6c4418bbdec22dc60182a36b6b09fea7b2c8aa11ce654715dd51e80e5aeaa3bc.jpg",
+      "source": {
+        "url": "https://x.com/krishnerkar/status/2131877531280347304",
+        "authorName": "krish",
+        "authorUrl": "https://x.com/krishnerkar"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · Building the Sagrada Família in 144 years",
+          "description": "A construction time-lapse traces the basilica from its foundations to its towers.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-sagrada-familia",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜圣家堂 144 年建造延时",
+          "description": "两分钟浓缩教堂建造过程。作者描述了从档案、图纸和照片到三维场景的步骤。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-sagrada-familia",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜聖家堂 144 年建造延時",
+          "description": "兩分鐘濃縮教堂建造過程。作者描述了從檔案、圖紙和照片到三維場景的步驟。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-sagrada-familia",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜サグラダ・ファミリアの建設史",
+          "description": "krish による「サグラダ・ファミリアの建設史」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-sagrada-familia",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 사그라다 파밀리아의 144년",
+          "description": "krish의 「사그라다 파밀리아의 144년」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-sagrada-familia",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · 144 años de la Sagrada Familia",
+          "description": "«144 años de la Sagrada Familia», de krish. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-sagrada-familia",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · La Sagrada Família en accéléré",
+          "description": "« La Sagrada Família en accéléré » par krish. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-sagrada-familia",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · 144 Jahre Sagrada Família im Zeitraffer",
+          "description": "„144 Jahre Sagrada Família im Zeitraffer“ von krish. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-sagrada-familia",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · 144 anos da Sagrada Família",
+          "description": "“144 anos da Sagrada Família”, de krish. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-sagrada-familia",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-world-from-audio",
+      "title": "GPT-6.3 Astra · A world built from 56 seconds of sound",
+      "description": "A street reconstructed from sound alone plays alongside the original footage.",
+      "prompt": "Listen to the audio before viewing the film. Place traffic, footsteps and street noise on a timeline. Animate a street from those cues and compare both views in sync.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/27/27ede2ca95d7f49ac346c16b5ac6dca0a40f2778367b4503a24e8e4753f5dae9.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/f3/f313a96d117721b20f9e55f32b7fc4517308bee8b7e4e540632121b897431ebb.jpg",
+      "source": {
+        "url": "https://x.com/lawery_rolin/status/2131565952256930149",
+        "authorName": "金子",
+        "authorUrl": "https://x.com/lawery_rolin"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · A world built from 56 seconds of sound",
+          "description": "A street reconstructed from sound alone plays alongside the original footage.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-world-from-audio",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜只听 56 秒声音重建画面",
+          "description": "不给画面或事件描述，用声音推演场景。上下分屏对照原视频和代码生成的世界。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-world-from-audio",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜只聽 56 秒聲音重建畫面",
+          "description": "不給畫面或事件描述，用聲音推演場景。上下分屏對照原影片和程式碼生成的世界。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-world-from-audio",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜56秒の音から街を再現",
+          "description": "金子 による「56秒の音から街を再現」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-world-from-audio",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 56초의 소리로 재구성한 거리",
+          "description": "金子의 「56초의 소리로 재구성한 거리」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-world-from-audio",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Una calle a partir de 56 segundos de sonido",
+          "description": "«Una calle a partir de 56 segundos de sonido», de 金子. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-world-from-audio",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Reconstituer une rue à l’oreille",
+          "description": "« Reconstituer une rue à l’oreille » par 金子. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-world-from-audio",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Eine Straße aus 56 Sekunden Ton",
+          "description": "„Eine Straße aus 56 Sekunden Ton“ von 金子. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-world-from-audio",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Uma rua a partir de 56 segundos de som",
+          "description": "“Uma rua a partir de 56 segundos de som”, de 金子. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-world-from-audio",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-ink-dragon",
+      "title": "GPT-6.3 Astra · An ink dragon in 20 seconds",
+      "description": "Ink spreads across paper and gathers into the shape of a dragon.",
+      "prompt": "Animate a drop of ink soaking into paper. Draw the dragon out of the spreading ink, pass it through clouds and let its tail fade into dry brush marks.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/73/73126535250207e32a734a1b2948db58317ae800f26c991b10cd9e12f2c1949e.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/6d/6d9a149e65c8725da4de1a243c4fa6567374aa14796ad5d112ea9fe66f890342.jpg",
+      "source": {
+        "url": "https://x.com/j4kcdq/status/2131519395314925694",
+        "authorName": "Dzy",
+        "authorUrl": "https://x.com/j4kcdq"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · An ink dragon in 20 seconds",
+          "description": "Ink spreads across paper and gathers into the shape of a dragon.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-ink-dragon",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜20 秒水墨中国龙",
+          "description": "用程序控制墨色和龙的动态。适合展示东方题材与代码动画的结合。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-ink-dragon",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜20 秒水墨中國龍",
+          "description": "用程序控制墨色和龍的動態。適合展示東方題材與程式碼動畫的結合。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-ink-dragon",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜水墨画の龍が動く20秒",
+          "description": "Dzy による「水墨画の龍が動く20秒」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-ink-dragon",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 수묵으로 그린 용",
+          "description": "Dzy의 「수묵으로 그린 용」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-ink-dragon",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Un dragón de tinta en 20 segundos",
+          "description": "«Un dragón de tinta en 20 segundos», de Dzy. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-ink-dragon",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Dragon à l’encre en 20 secondes",
+          "description": "« Dragon à l’encre en 20 secondes » par Dzy. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-ink-dragon",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Ein Tuschedrache in 20 Sekunden",
+          "description": "„Ein Tuschedrache in 20 Sekunden“ von Dzy. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-ink-dragon",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Um dragão de tinta em 20 segundos",
+          "description": "“Um dragão de tinta em 20 segundos”, de Dzy. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-ink-dragon",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-rain-city",
+      "title": "GPT-6.3 Astra · A deserted city in the rain",
+      "description": "Street lights reflect in flooded roads as the player walks through a ruined district.",
+      "prompt": "Create a walk through rain-soaked alleys. Reflect shop lights in puddles, fade distant buildings into fog and change the sound of footsteps on each surface.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/9f/9f98e5e02b9b3a6d250ccccc2f37a784183ca025752f9ecd01921c2e7cef604f.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/af/affa144eae7e569b2e7c1aa649960053d29de67667f843866fe77efe6d61f247.jpg",
+      "source": {
+        "url": "https://x.com/TokenGremlin/status/2131546330287784256",
+        "authorName": "Token Gremlin",
+        "authorUrl": "https://x.com/TokenGremlin"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · A deserted city in the rain",
+          "description": "Street lights reflect in flooded roads as the player walks through a ruined district.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-rain-city",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜暴雨中的欧洲废城",
+          "description": "燃烧的车辆、雾、反射和角色动作共同构成城市游戏环境。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-rain-city",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜暴雨中的歐洲廢城",
+          "description": "燃燒的車輛、霧、反射和角色動作共同構成城市遊戲環境。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-rain-city",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜豪雨の廃墟を歩く",
+          "description": "Token Gremlin による「豪雨の廃墟を歩く」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-rain-city",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 폭우 속 폐허가 된 도시",
+          "description": "Token Gremlin의 「폭우 속 폐허가 된 도시」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-rain-city",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Una ciudad en ruinas bajo la lluvia",
+          "description": "«Una ciudad en ruinas bajo la lluvia», de Token Gremlin. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-rain-city",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Une ville abandonnée sous la pluie",
+          "description": "« Une ville abandonnée sous la pluie » par Token Gremlin. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-rain-city",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Eine verlassene Stadt im Regen",
+          "description": "„Eine verlassene Stadt im Regen“ von Token Gremlin. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-rain-city",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Uma cidade abandonada na chuva",
+          "description": "“Uma cidade abandonada na chuva”, de Token Gremlin. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-rain-city",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-pirate-ships",
+      "title": "GPT-6.3 Astra · A chase under sail",
+      "description": "Two ships circle islands in a playable Three.js sea scene.",
+      "prompt": "Make two sailing ships weave through rocky islands in Three.js. Let the hulls rise with the waves and trace each turn with a curved wake.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/b0/b0290211a522ac4f59c553612f71e2ce2285da726511054ec3f0b0fb551c7de8.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/b4/b43e913e96fd444a6eb0a994ec1993a2802e02268ba567df7310a19e1e605c43.jpg",
+      "source": {
+        "url": "https://x.com/akakuma0219/status/2131561938668945746",
+        "authorName": "あかくま屋",
+        "authorUrl": "https://x.com/akakuma0219"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · A chase under sail",
+          "description": "Two ships circle islands in a playable Three.js sea scene.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-pirate-ships",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜海盗船海上对战",
+          "description": "作者展示用 Three.js 制作的海上对战小游戏，并在原帖附试玩地址。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-pirate-ships",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜海盜船海上對戰",
+          "description": "作者展示用 Three.js 製作的海上對戰小遊戲，並在原帖附試玩地址。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-pirate-ships",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜帆船の追走劇",
+          "description": "あかくま屋 による「帆船の追走劇」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-pirate-ships",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 바다 위 범선 추격전",
+          "description": "あかくま屋의 「바다 위 범선 추격전」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-pirate-ships",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Persecución a vela",
+          "description": "«Persecución a vela», de あかくま屋. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-pirate-ships",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Poursuite en mer",
+          "description": "« Poursuite en mer » par あかくま屋. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-pirate-ships",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Eine Verfolgungsjagd unter Segeln",
+          "description": "„Eine Verfolgungsjagd unter Segeln“ von あかくま屋. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-pirate-ships",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Perseguição a vela",
+          "description": "“Perseguição a vela”, de あかくま屋. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-pirate-ships",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-cpp-short",
+      "title": "GPT-6.3 Astra · A minute in 19 shots of C++",
+      "description": "A short film built in code moves between small details and open landscapes.",
+      "prompt": "Plan 19 shots for a one-minute nature film rendered in C++. Begin with dew on grass and end on a wide horizon. Keep wind and light consistent across cuts.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/70/7026632edf6375f3fcc544dc4c6eec12b5a5cbb726bbc2fad99b1dd89e05f499.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/5e/5e9e464aa8af00cf145ddeb3b7d202656bfe807945d0dc4276e495f3e2c981a6.jpg",
+      "source": {
+        "url": "https://x.com/studio_yebisu/status/2131579293029597259",
+        "authorName": "StudioYebisu",
+        "authorUrl": "https://x.com/studio_yebisu"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · A minute in 19 shots of C++",
+          "description": "A short film built in code moves between small details and open landscapes.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-cpp-short",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜一分钟、19 个镜头的 C++ 短片",
+          "description": "作者说明用 C++ 而非实拍素材搭建场景，适合拆解多镜头编排。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-cpp-short",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜一分鐘、19 個鏡頭的 C++ 短片",
+          "description": "作者說明用 C++ 而非實拍素材搭建場景，適合拆解多鏡頭編排。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-cpp-short",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜C++で描く19カットの短編",
+          "description": "StudioYebisu による「C++で描く19カットの短編」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-cpp-short",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · C++로 그린 19개 장면",
+          "description": "StudioYebisu의 「C++로 그린 19개 장면」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-cpp-short",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Un minuto de cine en C++",
+          "description": "«Un minuto de cine en C++», de StudioYebisu. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-cpp-short",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Une minute de cinéma en C++",
+          "description": "« Une minute de cinéma en C++ » par StudioYebisu. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-cpp-short",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Ein Kurzfilm in C++",
+          "description": "„Ein Kurzfilm in C++“ von StudioYebisu. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-cpp-short",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Um minuto de cinema em C++",
+          "description": "“Um minuto de cinema em C++”, de StudioYebisu. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-cpp-short",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-dance-tracking",
+      "title": "GPT-6.3 Astra · From dancer to stick figure",
+      "description": "A line drawing follows the joints of a dancer in a reference video.",
+      "prompt": "Track shoulders, elbows, wrists and legs in the supplied dance clip. Smooth the joint paths, draw a stick figure and play both versions side by side on the beat.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/f9/f9282717b488fa40c88d9262b1f644ab99a5d406751ebf931ba6d56e5e72dc9c.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/35/35d5880c1aae4acb6b0a2cfcf19859360fe445c3db1ef7bc5850591a6c078c82.jpg",
+      "source": {
+        "url": "https://x.com/miyayu_jp/status/2131530719952576700",
+        "authorName": "Miyayu",
+        "authorUrl": "https://x.com/miyayu_jp"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · From dancer to stick figure",
+          "description": "A line drawing follows the joints of a dancer in a reference video.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-dance-tracking",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜把舞蹈视频变成火柴人动画",
+          "description": "用火柴人复现舞者的关节运动，原片和简化动作便于对照。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-dance-tracking",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜把舞蹈影片變成火柴人動畫",
+          "description": "用火柴人復現舞者的關節運動，原片和簡化動作便於對照。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-dance-tracking",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜ダンスを棒人間で再現",
+          "description": "Miyayu による「ダンスを棒人間で再現」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-dance-tracking",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 춤을 따라 추는 막대 인형",
+          "description": "Miyayu의 「춤을 따라 추는 막대 인형」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-dance-tracking",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Una danza de líneas",
+          "description": "«Una danza de líneas», de Miyayu. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-dance-tracking",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Une danse en traits",
+          "description": "« Une danse en traits » par Miyayu. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-dance-tracking",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Ein tanzendes Strichmännchen",
+          "description": "„Ein tanzendes Strichmännchen“ von Miyayu. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-dance-tracking",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Uma dança em traços",
+          "description": "“Uma dança em traços”, de Miyayu. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-dance-tracking",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-ocean-life",
+      "title": "GPT-6.3 Astra · A living ocean simulation",
+      "description": "Schools of fish move around coral reefs in a simulated ocean.",
+      "prompt": "Make a reef where fish follow currents and avoid coral. Reduce light with depth and allow the viewer to select a fish and follow its route.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/4d/4d3a3e698f742f97a50a433df56ad02333683adae9467404bca8a8322f708fa6.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/96/96717ed42106e320adf0535a007f03e7ddaaa61907d084d67888a6becf06bfb3.jpg",
+      "source": {
+        "url": "https://x.com/pter/status/2131511624758669562",
+        "authorName": "Peter Vidani",
+        "authorUrl": "https://x.com/pter"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · A living ocean simulation",
+          "description": "Schools of fish move around coral reefs in a simulated ocean.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-ocean-life",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜海洋生态模拟器",
+          "description": "展示可观察的海洋生物和生态行为。适合从单个生物切入，讲清交互玩法。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-ocean-life",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜海洋生態模擬器",
+          "description": "展示可觀察的海洋生物和生態行為。適合從單個生物切入，講清互動玩法。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-ocean-life",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜海の生態系シミュレーター",
+          "description": "Peter Vidani による「海の生態系シミュレーター」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-ocean-life",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 해양 생태계 시뮬레이터",
+          "description": "Peter Vidani의 「해양 생태계 시뮬레이터」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-ocean-life",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Un océano vivo",
+          "description": "«Un océano vivo», de Peter Vidani. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-ocean-life",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Un récif vivant",
+          "description": "« Un récif vivant » par Peter Vidani. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-ocean-life",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Leben am Korallenriff",
+          "description": "„Leben am Korallenriff“ von Peter Vidani. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-ocean-life",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Um oceano vivo",
+          "description": "“Um oceano vivo”, de Peter Vidani. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-ocean-life",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-motion-loop",
+      "title": "GPT-6.3 Astra · Motion graphics in 15 seconds",
+      "description": "Code drives a sequence of graphic shapes and bold type.",
+      "prompt": "Create a looping motion study using geometric shapes and code. Rotate rings, overlap stars and cut between contrasting colors on the beat. Match the final frame to the first.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/12/1218e721436b4d9e6a8fea828ccc5ea09f7afc666b1392113f1c3961793aa55c.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/a2/a20dbeec39837b4abf4f4476910da4aa36e8a65e4595acacd8315b4c7b70e6ae.jpg",
+      "source": {
+        "url": "https://x.com/notjazii/status/2131490904997515461",
+        "authorName": "J A Z I I",
+        "authorUrl": "https://x.com/notjazii"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · Motion graphics in 15 seconds",
+          "description": "Code drives a sequence of graphic shapes and bold type.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-motion-loop",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜15 秒纯代码动效",
+          "description": "作者记录了生成耗时、成本和工具，称未用外部素材或图片生成。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-motion-loop",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜15 秒純程式碼動效",
+          "description": "作者記錄了生成耗時、成本和工具，稱未用外部素材或圖片生成。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-motion-loop",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜15秒のモーショングラフィックス",
+          "description": "J A Z I I による「15秒のモーショングラフィックス」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-motion-loop",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 15초 모션 그래픽",
+          "description": "J A Z I I의 「15초 모션 그래픽」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-motion-loop",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Gráficos en movimiento en 15 segundos",
+          "description": "«Gráficos en movimiento en 15 segundos», de J A Z I I. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-motion-loop",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Graphisme animé en 15 secondes",
+          "description": "« Graphisme animé en 15 secondes » par J A Z I I. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-motion-loop",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · 15 Sekunden animierte Grafik",
+          "description": "„15 Sekunden animierte Grafik“ von J A Z I I. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-motion-loop",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Animação gráfica em 15 segundos",
+          "description": "“Animação gráfica em 15 segundos”, de J A Z I I. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-motion-loop",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-music-layers",
+      "title": "GPT-6.3 Astra · Taking a soundtrack apart",
+      "description": "A music editor separates a track into layers and combines them again.",
+      "prompt": "Use an audio file cleared for reuse. Build a mixer that can solo, mute and balance each part, then play the layers back together in sync.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/ae/aeb8ca380c8d184390fe2e0032f4156e17ead15a93bd3b3289e5c82f939acc1a.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/1f/1f988a0dc46fde232eedc0e046eb25faefa3ef2ea2ec98efd35551a63da3e7a1.jpg",
+      "source": {
+        "url": "https://x.com/hideki_climax/status/2131576003990614360",
+        "authorName": "セカヤサ@AI×Web制作💻小林 秀樹",
+        "authorUrl": "https://x.com/hideki_climax"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · Taking a soundtrack apart",
+          "description": "A music editor separates a track into layers and combines them again.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-music-layers",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜拆开背景音乐再合成",
+          "description": "通过短视频展示一段音乐的拆分与重新组合，适合说明声音编辑过程。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-music-layers",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜拆開背景音樂再合成",
+          "description": "透過短影片展示一段音樂的拆分與重新組合，適合說明聲音編輯過程。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-music-layers",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜BGMを分解して再合成",
+          "description": "セカヤサ@AI×Web制作💻小林 秀樹 による「BGMを分解して再合成」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-music-layers",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 배경음악 분리와 재조합",
+          "description": "セカヤサ@AI×Web制作💻小林 秀樹의 「배경음악 분리와 재조합」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-music-layers",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Desmontar una banda sonora",
+          "description": "«Desmontar una banda sonora», de セカヤサ@AI×Web制作💻小林 秀樹. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-music-layers",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Décomposer une bande-son",
+          "description": "« Décomposer une bande-son » par セカヤサ@AI×Web制作💻小林 秀樹. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-music-layers",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Eine Tonspur zerlegen",
+          "description": "„Eine Tonspur zerlegen“ von セカヤサ@AI×Web制作💻小林 秀樹. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-music-layers",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Desmontando uma trilha sonora",
+          "description": "“Desmontando uma trilha sonora”, de セカヤサ@AI×Web制作💻小林 秀樹. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-music-layers",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-dream-garden",
+      "title": "GPT-6.3 Astra · An interactive garden in the clouds",
+      "description": "A pavilion and a pine tree sit on an island that responds to touch.",
+      "prompt": "Build a floating garden in a sea of clouds. Let viewers rotate the camera, stir pine branches and light a pavilion. Match each gesture with a sound.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/fa/fada9c38c3ffb6f2a7da166e7b86f4aae50b9c2f4f42e2620d14d89bc4263350.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/71/714869d0de041c43ee65bea49f600dfb6f222a15192393efc505e6559c4e91be.jpg",
+      "source": {
+        "url": "https://x.com/op7418/status/2131590027503436112",
+        "authorName": "歸藏(guizang.ai)",
+        "authorUrl": "https://x.com/op7418"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · An interactive garden in the clouds",
+          "description": "A pavilion and a pine tree sit on an island that responds to touch.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-dream-garden",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜可交互的中式梦境",
+          "description": "作者展示可逐个交互的场景元素，并在原帖附体验地址。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-dream-garden",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜可互動的中式夢境",
+          "description": "作者展示可逐個互動的場景元素，並在原帖附體驗地址。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-dream-garden",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜雲海に浮かぶ庭園",
+          "description": "歸藏(guizang.ai) による「雲海に浮かぶ庭園」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-dream-garden",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 구름 위 정원",
+          "description": "歸藏(guizang.ai)의 「구름 위 정원」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-dream-garden",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Un jardín entre nubes",
+          "description": "«Un jardín entre nubes», de 歸藏(guizang.ai). Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-dream-garden",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Jardin suspendu dans les nuages",
+          "description": "« Jardin suspendu dans les nuages » par 歸藏(guizang.ai). Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-dream-garden",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Ein Garten in den Wolken",
+          "description": "„Ein Garten in den Wolken“ von 歸藏(guizang.ai). Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-dream-garden",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Um jardim nas nuvens",
+          "description": "“Um jardim nas nuvens”, de 歸藏(guizang.ai). Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-dream-garden",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-humanity-mv",
+      "title": "GPT-6.3 Astra · From lyrics to a music video",
+      "description": "The creator connects songwriting, music selection and editing around the theme of humanity.",
+      "prompt": "Write a song about how people remember one another. Plan shots of windows, crowds and street lights. Match cuts to the lyrics and distinguish the verse from the chorus.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/59/5926d9700482466e378212d8fd77c4f8e3806821b5f6b978cb727dff2a8673b3.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/b7/b7a94e8a7b9387cba985ffef020c22e5307bf395798be6f6597c127fcfcc7b79.jpg",
+      "source": {
+        "url": "https://x.com/nayuengin/status/2131495293971832968",
+        "authorName": "なゆえんじん",
+        "authorUrl": "https://x.com/nayuengin"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · From lyrics to a music video",
+          "description": "The creator connects songwriting, music selection and editing around the theme of humanity.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-humanity-mv",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜从人类主题歌词到完整 MV",
+          "description": "作者把写词、用 Suno MCP 制作歌曲、选曲与制作 MV 串在一条指令里。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-humanity-mv",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜從人類主題歌詞到完整 MV",
+          "description": "作者把寫詞、用 Suno MCP 製作歌曲、選曲與製作 MV 串在一條指令里。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-humanity-mv",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜人類をテーマにしたMV",
+          "description": "なゆえんじん による「人類をテーマにしたMV」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-humanity-mv",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 인류를 주제로 만든 뮤직비디오",
+          "description": "なゆえんじん의 「인류를 주제로 만든 뮤직비디오」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-humanity-mv",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Un videoclip sobre la humanidad",
+          "description": "«Un videoclip sobre la humanidad», de なゆえんじん. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-humanity-mv",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Un clip sur l’humanité",
+          "description": "« Un clip sur l’humanité » par なゆえんじん. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-humanity-mv",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Ein Musikvideo über Menschlichkeit",
+          "description": "„Ein Musikvideo über Menschlichkeit“ von なゆえんじん. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-humanity-mv",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Um clipe sobre a humanidade",
+          "description": "“Um clipe sobre a humanidade”, de なゆえんじん. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-humanity-mv",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-peach-blossom",
+      "title": "GPT-6.3 Astra · A voyage to Peach Blossom Spring",
+      "description": "Blossoms and fish guide a boat toward the village in Tao Yuanming’s story.",
+      "prompt": "Guide a boat through drifting peach blossoms into a narrow cave. Open the view onto fields, winding paths and cottages, with fish moving below the boat.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/15/159fb6c629a22063a1bfb4bc293b744a8da09ea9bc923bf9e8a93fb9d7c1f561.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/03/039834828639899d99e4561330a170c3fbecf9de95e5d838ebfbab6540f4551f.jpg",
+      "source": {
+        "url": "https://x.com/dotey/status/2131909617349480880",
+        "authorName": "宝玉",
+        "authorUrl": "https://x.com/dotey"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · A voyage to Peach Blossom Spring",
+          "description": "Blossoms and fish guide a boat toward the village in Tao Yuanming’s story.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-peach-blossom",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜《桃花源记》三维游历",
+          "description": "从落花、游鱼到村落人物，作者反复修改场景，附在线作品与源码。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-peach-blossom",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜《桃花源記》三維遊歷",
+          "description": "從落花、游魚到村落人物，作者反復修改場景，附在線作品與源碼。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-peach-blossom",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜『桃花源記』を立体で旅する",
+          "description": "宝玉 による「『桃花源記』を立体で旅する」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-peach-blossom",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 도화원기 속으로 떠나는 여행",
+          "description": "宝玉의 「도화원기 속으로 떠나는 여행」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-peach-blossom",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · El manantial de los melocotoneros",
+          "description": "«El manantial de los melocotoneros», de 宝玉. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-peach-blossom",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · La source aux fleurs de pêcher",
+          "description": "« La source aux fleurs de pêcher » par 宝玉. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-peach-blossom",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Zur Pfirsichblütenquelle",
+          "description": "„Zur Pfirsichblütenquelle“ von 宝玉. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-peach-blossom",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · A nascente dos pessegueiros em flor",
+          "description": "“A nascente dos pessegueiros em flor”, de 宝玉. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-peach-blossom",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-london-paint",
+      "title": "GPT-6.3 Astra · Drawing London in Paint",
+      "description": "A screen recording shows a London street taking shape in Microsoft Paint.",
+      "prompt": "Draw a London street with basic tools. Establish the vanishing point, build the façades, add windows and lamps, then shade the road. Record the steps as a time-lapse.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/22/22e1b26a2c969046bc006bbbb5013e0dd5d1d5779dd21db8267cd233adeff8fc.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/93/93fa6653a54fcf36d6b6d6dce85fe14d8390453009b5353dde3cd286d5502671.jpg",
+      "source": {
+        "url": "https://x.com/UFO2002616/status/2131494081184567652",
+        "authorName": "Heithon",
+        "authorUrl": "https://x.com/UFO2002616"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · Drawing London in Paint",
+          "description": "A screen recording shows a London street taking shape in Microsoft Paint.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-london-paint",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜用 Windows 画图绘制伦敦街头",
+          "description": "作者展示用鼠标逐步作画的过程，视频加速呈现透视与细节的形成。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-london-paint",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜用 Windows 小畫家繪製倫敦街頭",
+          "description": "作者展示用滑鼠逐步作畫的過程，影片加速呈現透視與細節的形成。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-london-paint",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜ペイントで描くロンドン",
+          "description": "Heithon による「ペイントで描くロンドン」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-london-paint",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 그림판으로 그리는 런던",
+          "description": "Heithon의 「그림판으로 그리는 런던」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-london-paint",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Londres en Paint",
+          "description": "«Londres en Paint», de Heithon. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-london-paint",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Londres dans Paint",
+          "description": "« Londres dans Paint » par Heithon. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-london-paint",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · London in Paint",
+          "description": "„London in Paint“ von Heithon. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-london-paint",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Londres no Paint",
+          "description": "“Londres no Paint”, de Heithon. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-london-paint",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-yuanmingyuan",
+      "title": "GPT-6.3 Astra · A tour of the Old Summer Palace",
+      "description": "A seven-minute digital reconstruction connects gardens, bridges and waterside halls.",
+      "prompt": "Plan a boat tour from historical paintings of Yuanmingyuan. Model pavilions and bridges in Blender, animate the journey in Three.js and identify conjectural details.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/f2/f2115561aec1e526e68c05a617099cbb368d5ca6c6ff4f0ff9b752e2025a481d.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/0e/0ed8f4e63f98f10cae0c2556ef29a274d07e130443135d559dc46876a288b376.jpg",
+      "source": {
+        "url": "https://x.com/Delroy715/status/2131678339857625329",
+        "authorName": "码农暖爸",
+        "authorUrl": "https://x.com/Delroy715"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · A tour of the Old Summer Palace",
+          "description": "A seven-minute digital reconstruction connects gardens, bridges and waterside halls.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-yuanmingyuan",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜七分钟圆明园复原漫游",
+          "description": "参考《圆明园四十景图》等资料，用 Blender 建模、Three.js 制作动画。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-yuanmingyuan",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜七分鐘圓明園復原漫遊",
+          "description": "參考《圓明園四十景圖》等資料，用 Blender 建模、Three.js 製作動畫。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-yuanmingyuan",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜円明園を水上から巡る",
+          "description": "码农暖爸 による「円明園を水上から巡る」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-yuanmingyuan",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 원명원 수상 탐방",
+          "description": "码农暖爸의 「원명원 수상 탐방」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-yuanmingyuan",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Visita al antiguo Palacio de Verano",
+          "description": "«Visita al antiguo Palacio de Verano», de 码农暖爸. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-yuanmingyuan",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Visite du palais d’Été impérial de Yuanmingyuan",
+          "description": "« Visite du palais d’Été impérial de Yuanmingyuan » par 码农暖爸. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-yuanmingyuan",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Rundgang durch den Alten Sommerpalast",
+          "description": "„Rundgang durch den Alten Sommerpalast“ von 码农暖爸. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-yuanmingyuan",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Passeio pelo Antigo Palácio de Verão",
+          "description": "“Passeio pelo Antigo Palácio de Verão”, de 码农暖爸. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-yuanmingyuan",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-sea-next-door",
+      "title": "GPT-6.3 Astra · The Sea Next Door",
+      "description": "An original science fiction story becomes a sequence of scenes rendered in code.",
+      "prompt": "Write a short film about a future city and the sea. Use rain, a lit window and a distant tide to build suspense. Break the script into camera moves and timed scenes.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/59/590e8950c9fa99f57630123289c2b764158f80ad1e8ef757a73f3b47d1713c1f.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/59/59941712b37433cf76d194a204d46890b3b9ab9789c4659fa3fc06dbfb732a3b.jpg",
+      "source": {
+        "url": "https://x.com/gengdaJ/status/2131622534596718738",
+        "authorName": "逸尘",
+        "authorUrl": "https://x.com/gengdaJ"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · The Sea Next Door",
+          "description": "An original science fiction story becomes a sequence of scenes rendered in code.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-sea-next-door",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜原创科幻短片《隔壁有海》",
+          "description": "先写未来题材剧本，再用代码完成影片，适合展示剧本到镜头的流程。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-sea-next-door",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜原創科幻短片《隔壁有海》",
+          "description": "先寫未來題材劇本，再用程式碼完成影片，適合展示劇本到鏡頭的流程。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-sea-next-door",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜隣には海がある",
+          "description": "逸尘 による「隣には海がある」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-sea-next-door",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 옆집에는 바다가 있다",
+          "description": "逸尘의 「옆집에는 바다가 있다」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-sea-next-door",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · El mar de al lado",
+          "description": "«El mar de al lado», de 逸尘. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-sea-next-door",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · La mer d’à côté",
+          "description": "« La mer d’à côté » par 逸尘. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-sea-next-door",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Das Meer nebenan",
+          "description": "„Das Meer nebenan“ von 逸尘. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-sea-next-door",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · O mar ao lado",
+          "description": "“O mar ao lado”, de 逸尘. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-sea-next-door",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-future-city",
+      "title": "GPT-6.3 Astra · A walk through a city of the future",
+      "description": "A third-person camera follows a character under elevated roads and neon signs.",
+      "prompt": "Build a third-person walk from a shopfront to a busy junction under layered highways. Have pedestrians give way and move the camera closer in tight spaces.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/90/901858b7f6c3ce23deb80b4753052c46dd0b72f73861278950b74dccac05c1fa.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/c9/c944c22eeabb3c2da48c80b4de0a435e13a0d680732928156d9158441f675bd2.jpg",
+      "source": {
+        "url": "https://x.com/xikhar/status/2131710174582960467",
+        "authorName": "Shikhar",
+        "authorUrl": "https://x.com/xikhar"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · A walk through a city of the future",
+          "description": "A third-person camera follows a character under elevated roads and neon signs.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-future-city",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜未来城市第三人称漫游",
+          "description": "约 84 秒的早期预览。角色穿过高架和霓虹街道，作者列出 Unreal、fal 和 Blender。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-future-city",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜未來城市第三人稱漫遊",
+          "description": "約 84 秒的早期預覽。角色穿過高架和霓虹街道，作者列出 Unreal、fal 和 Blender。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-future-city",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜未来都市の散策",
+          "description": "Shikhar による「未来都市の散策」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-future-city",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 미래 도시 산책",
+          "description": "Shikhar의 「미래 도시 산책」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-future-city",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Paseo por la ciudad del futuro",
+          "description": "«Paseo por la ciudad del futuro», de Shikhar. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-future-city",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Dans la ville du futur",
+          "description": "« Dans la ville du futur » par Shikhar. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-future-city",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Unterwegs in der Stadt der Zukunft",
+          "description": "„Unterwegs in der Stadt der Zukunft“ von Shikhar. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-future-city",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Pelas ruas da cidade do futuro",
+          "description": "“Pelas ruas da cidade do futuro”, de Shikhar. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-future-city",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-football-analysis",
+      "title": "GPT-6.3 Astra · Breaking down a goal",
+      "description": "The replay uses arrows and commentary to explain the movement before a goal.",
+      "prompt": "Pause an authorized match clip before the decisive pass. Trace the runs and show the space they open. Resume the replay with a short explanation of the goal.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/99/990129ff3e563e4e5cd1c0a0bf81f5eb3085919e883a8aef50c919500b9680bb.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/0a/0ab22857d6c0e5cd73e64c0d385ddd7c8aefb4f24d511fc2bddb451711fa6862.jpg",
+      "source": {
+        "url": "https://x.com/TheMoustafa_/status/2131471102853722370",
+        "authorName": "Moustafa Elhadary",
+        "authorUrl": "https://x.com/TheMoustafa_"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · Breaking down a goal",
+          "description": "The replay uses arrows and commentary to explain the movement before a goal.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-football-analysis",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜足球进球战术解说",
+          "description": "输入比赛片段，输出带分析箭头、球员评分和配音的战术复盘。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-football-analysis",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜足球進球戰術解說",
+          "description": "輸入比賽片段，輸出帶分析箭頭、球員評分和配音的戰術分析。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-football-analysis",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜ゴールを生んだ動き",
+          "description": "Moustafa Elhadary による「ゴールを生んだ動き」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-football-analysis",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 득점으로 이어진 움직임",
+          "description": "Moustafa Elhadary의 「득점으로 이어진 움직임」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-football-analysis",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · La jugada de un gol",
+          "description": "«La jugada de un gol», de Moustafa Elhadary. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-football-analysis",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Décrypter un but",
+          "description": "« Décrypter un but » par Moustafa Elhadary. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-football-analysis",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Wie ein Tor entsteht",
+          "description": "„Wie ein Tor entsteht“ von Moustafa Elhadary. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-football-analysis",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Anatomia de um gol",
+          "description": "“Anatomia de um gol”, de Moustafa Elhadary. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-football-analysis",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-sutro-baths",
+      "title": "GPT-6.3 Astra · Rebuilding the Sutro Baths",
+      "description": "A Blender reconstruction brings back the glass halls of the San Francisco baths.",
+      "prompt": "Use historical plans and photos to reconstruct the Sutro Baths. Move from a coastal view into the glass hall, showing its trusses, pools and natural light.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/1f/1f02b13f25fc6c6cb429f039ff2c38ea662cf2cbebcf3e123f6ce1de39927f57.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/24/248692ff951d56ef1edbacdcbbac79f0d5de78d987316339182793c64a7a7356.jpg",
+      "source": {
+        "url": "https://x.com/sharifshameem/status/2131470229683548483",
+        "authorName": "Sharif Shameem",
+        "authorUrl": "https://x.com/sharifshameem"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · Rebuilding the Sutro Baths",
+          "description": "A Blender reconstruction brings back the glass halls of the San Francisco baths.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-sutro-baths",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜旧金山苏特罗浴场复原",
+          "description": "结合建筑图纸、历史照片，在 Blender 中搭建已消失的公共浴场。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-sutro-baths",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜舊金山蘇特羅浴場復原",
+          "description": "結合建築圖紙、歷史照片，在 Blender 中搭建已消失的公共浴場。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-sutro-baths",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜スートロ浴場の復元",
+          "description": "Sharif Shameem による「スートロ浴場の復元」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-sutro-baths",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 수트로 목욕탕 복원",
+          "description": "Sharif Shameem의 「수트로 목욕탕 복원」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-sutro-baths",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Los baños Sutro en 3D",
+          "description": "«Los baños Sutro en 3D», de Sharif Shameem. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-sutro-baths",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Les bains Sutro retrouvés",
+          "description": "« Les bains Sutro retrouvés » par Sharif Shameem. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-sutro-baths",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Die Sutro Baths in 3D",
+          "description": "„Die Sutro Baths in 3D“ von Sharif Shameem. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-sutro-baths",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Os banhos Sutro em 3D",
+          "description": "“Os banhos Sutro em 3D”, de Sharif Shameem. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-sutro-baths",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-sunset-station",
+      "title": "GPT-6.3 Astra · A Japanese station at sunset",
+      "description": "Low sunlight falls across platform signs, overhead lines and railway tracks.",
+      "prompt": "Model a Japanese train platform in Three.js. Move along it slowly as sunlight cuts through the canopy wires. Let reflections on the rails and a distant train signal the approaching evening.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/a4/a4c377396d89b8a2f0ac58835607d7e94d7f57ef8ad8dc44a2a994d77c48f815.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/d4/d487d0e85ed2a114bac614a932465489da996315f115d91a50a92534b3066884.jpg",
+      "source": {
+        "url": "https://x.com/norio/status/2131707015533871262",
+        "authorName": "norio",
+        "authorUrl": "https://x.com/norio"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · A Japanese station at sunset",
+          "description": "Low sunlight falls across platform signs, overhead lines and railway tracks.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-sunset-station",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜黄昏的日本电车站",
+          "description": "约 20 秒 Three.js 场景，站台标识、铁轨、电线和逆光构成空间感。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-sunset-station",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜黃昏的日本電車站",
+          "description": "約 20 秒 Three.js 場景，站台標識、鐵軌、電線和逆光構成空間感。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-sunset-station",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜夕暮れの駅",
+          "description": "norio による「夕暮れの駅」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-sunset-station",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 해 질 녘 일본 기차역",
+          "description": "norio의 「해 질 녘 일본 기차역」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-sunset-station",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Una estación japonesa al atardecer",
+          "description": "«Una estación japonesa al atardecer», de norio. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-sunset-station",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Une gare japonaise au couchant",
+          "description": "« Une gare japonaise au couchant » par norio. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-sunset-station",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Ein japanischer Bahnhof im Abendlicht",
+          "description": "„Ein japanischer Bahnhof im Abendlicht“ von norio. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-sunset-station",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Uma estação japonesa ao pôr do sol",
+          "description": "“Uma estação japonesa ao pôr do sol”, de norio. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-sunset-station",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-dance-recut",
+      "title": "GPT-6.3 Astra · Cutting a dance to a new rhythm",
+      "description": "A second video guides the timing and shot changes of a dance edit.",
+      "prompt": "Map beats, framing and cuts in a reference edit. Recut authorized dance material so key gestures land on strong beats. Preserve continuous moves and select a cover frame.",
+      "promptKind": "pagepop-recreation",
+      "videoUrl": "https://agent-imagex.pagepop.cn/case-library-assets/content/17/171b3476e40b52a057dff3f2ed5a0d3e4d8b2372c56322ffe34657073c7de858.mp4",
+      "coverUrl": "https://agent-imagex.pagepop.cn/case-library-assets/cover/05/05b0fdc9cb251173b2c8fc26d84fae7f9747a24e129db5805b36efc462baa0b5.jpg",
+      "source": {
+        "url": "https://x.com/MiraMusic_AI/status/2131577164231512152",
+        "authorName": "MiraMusic",
+        "authorUrl": "https://x.com/MiraMusic_AI"
+      },
+      "locales": {
+        "en-US": {
+          "title": "GPT-6.3 Astra · Cutting a dance to a new rhythm",
+          "description": "A second video guides the timing and shot changes of a dance edit.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-dance-recut",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "GPT-6.3 Astra｜参考一支视频的节奏重剪舞蹈",
+          "description": "把舞蹈素材与剪辑参考交给模型，作者称还生成了缩略图。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-dance-recut",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "GPT-6.3 Astra｜參考一支影片的節奏重剪舞蹈",
+          "description": "把舞蹈素材與剪輯參考交給模型，作者稱還生成了縮圖。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-dance-recut",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "GPT-6.3 Astra｜ダンスを別のリズムで再編集",
+          "description": "MiraMusic による「ダンスを別のリズムで再編集」の全編です。GPT-6.3 Astra を使った作品と、再現用の参考プロンプトをご覧ください。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-dance-recut",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "GPT-6.3 Astra · 새로운 리듬으로 편집한 춤",
+          "description": "MiraMusic의 「새로운 리듬으로 편집한 춤」 전체 영상입니다. GPT-6.3 Astra로 만든 작품과 재현용 프롬프트를 함께 살펴보세요.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-dance-recut",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "GPT-6.3 Astra · Otro ritmo para una danza",
+          "description": "«Otro ritmo para una danza», de MiraMusic. Mira el vídeo completo creado con GPT-6.3 Astra y prueba el prompt para recrear la escena.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-dance-recut",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "GPT-6.3 Astra · Remonter une danse",
+          "description": "« Remonter une danse » par MiraMusic. Découvrez la vidéo complète réalisée avec GPT-6.3 Astra et une suggestion de prompt pour recréer la scène.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-dance-recut",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "GPT-6.3 Astra · Ein Tanz im neuen Rhythmus",
+          "description": "„Ein Tanz im neuen Rhythmus“ von MiraMusic. Das vollständige Video zu GPT-6.3 Astra mit einem Prompt zum Nachgestalten.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-dance-recut",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "GPT-6.3 Astra · Um novo ritmo para a dança",
+          "description": "“Um novo ritmo para a dança”, de MiraMusic. Assista ao vídeo completo criado com GPT-6.3 Astra e veja uma sugestão de prompt para recriar a cena.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-dance-recut",
           "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
         }
       }

@@ -105,9 +105,11 @@ test('preserves explicit prompt provenance and distinguishes editorial recreatio
 test('published original prompts remain byte-identical as new examples are added', () => {
   const hashes = JSON.parse(readFileSync(new URL('./original-prompt-hashes.json', import.meta.url), 'utf8')) as Record<string, string>;
   const data = validateData(JSON.parse(readFileSync(new URL('../data/cases.json', import.meta.url), 'utf8')));
-  assert.deepEqual(Object.keys(hashes).sort(), data.cases.filter(c => c.promptKind !== 'pagepop-recreation').map(c => c.slug).sort());
+  const references = validateData(JSON.parse(readFileSync(new URL('../data/reference-projects.json', import.meta.url), 'utf8')));
+  const entries = [...data.cases, ...references.cases];
+  assert.deepEqual(Object.keys(hashes).sort(), entries.filter(c => c.promptKind !== 'pagepop-recreation').map(c => c.slug).sort());
   for (const [slug, expected] of Object.entries(hashes)) {
-    const entry = data.cases.find(entry => entry.slug === slug);
+    const entry = entries.find(entry => entry.slug === slug);
     assert.ok(entry, `Published original missing: ${slug}`);
     assert.notEqual(entry.promptKind, 'pagepop-recreation', `Original prompt relabeled: ${slug}`);
     assert.equal(createHash('sha256').update(entry.prompt).digest('hex'), expected, `Original prompt changed: ${slug}`);
@@ -154,15 +156,29 @@ test('renders nine localized indexes, six linked previews and fourteen complete 
 });
 
 test('source-only entries use their own project without publishing pending PagePop routes', () => {
-  const data = validateData(JSON.parse(readFileSync(new URL('../data/cases.json', import.meta.url), 'utf8')));
+  const data = validateData(JSON.parse(readFileSync(new URL('../data/reference-projects.json', import.meta.url), 'utf8')));
   const files = renderFiles(data);
   for (const entry of data.cases.filter(item => item.sourceOnly)) {
     const doc = files.get(`prompts/${entry.slug}.md`)!;
     assert.ok(doc.includes(`[Watch](${entry.source.url})`));
+    assert.ok(doc.includes('## Collection indexes by language'));
     assert.ok(!doc.includes(entry.locales['en-US'].detailUrl));
     for (const coverUrl of ['https://raw.githubusercontent.com/other/repo/main/image.png', 'https://evil.example/image.png']) {
       assert.throws(() => validateData({...data, cases: [{...entry, coverUrl}]}));
     }
     assert.throws(() => validateData({...data, cases: [{...entry, source: {...entry.source, authorUrl: 'https://github.com/other'}}]}));
   }
+});
+
+test('the collection links to published pages and preserves separate reference documents', () => {
+  const active = validateData(JSON.parse(readFileSync(new URL('../data/cases.json', import.meta.url), 'utf8')));
+  const references = validateData(JSON.parse(readFileSync(new URL('../data/reference-projects.json', import.meta.url), 'utf8')));
+  const files = renderFiles(active, references);
+  const index = files.get('README.md')!;
+  assert.ok(active.cases.every(item => !item.sourceOnly && index.includes(item.locales['en-US'].detailUrl)));
+  for (const ref of references.cases) {
+    assert.ok(ref.sourceOnly && !index.includes(ref.source.url));
+    assert.ok(files.get('prompts/' + ref.slug + '.md')!.includes(ref.source.url));
+  }
+  assert.throws(() => renderFiles(active, active), /Invalid or duplicate/);
 });

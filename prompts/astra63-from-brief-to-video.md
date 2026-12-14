@@ -1,4 +1,4 @@
-<!-- Generated from data/cases.json. -->
+<!-- Generated from data/reference-projects.json. -->
 
 # From Brief to Video · Editable type in motion
 
@@ -16,7 +16,7 @@ Original creator: Altan Esmer · [Original source](https://github.com/AltanEsmer
 Create a silent ten-second title sequence at 1280 × 720 and 30 fps. Draw “Write” stroke by stroke for three seconds, bounce a small shape across “Animate” for four, then turn it into a play icon beside “Export” for three. Store text, duration and motion in editable JSON. Render the MP4 locally and check the cuts at 3 and 7 seconds.
 ```
 
-## Languages
+## Collection indexes by language
 
 - [English](../README.md)
 - [简体中文](../README_zh-CN.md)

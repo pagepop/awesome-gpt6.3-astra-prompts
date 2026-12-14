@@ -16,7 +16,7 @@ Original creator: ashlikesai · [Original source](https://github.com/ashlikesai/
 Write a Blender Python sequence at 24 fps in three ten-second acts. Crane up with a brass sun above a market, glide behind a rowboat through a sea gate as a whale surfaces, then follow a torch up a snowy pass. Match-cut the sun, the reflection in the whale’s eye and a gold disc. Build procedural materials and a separate sound cue for each transition. Deliver editable scenes and a 720-frame preview.
 ```
 
-## Languages
+## Collection indexes by language
 
 - [English](../README.md)
 - [简体中文](../README_zh-CN.md)

@@ -16,7 +16,7 @@ Original creator: noircpu · [Original source](https://github.com/noircpu/astra-
 Code one ten-second 3D tracking shot through a deserted corridor. Keep the lens fixed as lights go out one by one in the mist. Reveal a distant silhouette for a moment, pause in darkness, then fill the frame with a single eye. Render a silent 1080p preview. Check that the figure stays hidden until the intended reveal.
 ```
 
-## Languages
+## Collection indexes by language
 
 - [English](../README.md)
 - [简体中文](../README_zh-CN.md)

@@ -159,6 +159,7 @@ test('source-only entries use their own project without publishing pending PageP
   for (const entry of data.cases.filter(item => item.sourceOnly)) {
     const doc = files.get(`prompts/${entry.slug}.md`)!;
     assert.ok(doc.includes(`[Watch](${entry.source.url})`));
+    assert.ok(doc.includes('## Collection indexes by language'));
     assert.ok(!doc.includes(entry.locales['en-US'].detailUrl));
     for (const coverUrl of ['https://raw.githubusercontent.com/other/repo/main/image.png', 'https://evil.example/image.png']) {
       assert.throws(() => validateData({...data, cases: [{...entry, coverUrl}]}));

@@ -11,4 +11,4 @@ for (const [name, content] of renderFiles(data, references)) {
   await mkdir(dirname(path), { recursive: true });
   await writeFile(path, content);
 }
-console.log(`Generated localized READMEs and ${data.cases.length} prompt documents from public data.`);
+console.log(`Generated localized READMEs and ${data.cases.length} published prompts plus ${references.cases.length} reference projects.`);

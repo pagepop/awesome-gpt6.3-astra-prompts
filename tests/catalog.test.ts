@@ -105,9 +105,11 @@ test('preserves explicit prompt provenance and distinguishes editorial recreatio
 test('published original prompts remain byte-identical as new examples are added', () => {
   const hashes = JSON.parse(readFileSync(new URL('./original-prompt-hashes.json', import.meta.url), 'utf8')) as Record<string, string>;
   const data = validateData(JSON.parse(readFileSync(new URL('../data/cases.json', import.meta.url), 'utf8')));
-  assert.deepEqual(Object.keys(hashes).sort(), data.cases.filter(c => c.promptKind !== 'pagepop-recreation').map(c => c.slug).sort());
+  const references = validateData(JSON.parse(readFileSync(new URL('../data/reference-projects.json', import.meta.url), 'utf8')));
+  const entries = [...data.cases, ...references.cases];
+  assert.deepEqual(Object.keys(hashes).sort(), entries.filter(c => c.promptKind !== 'pagepop-recreation').map(c => c.slug).sort());
   for (const [slug, expected] of Object.entries(hashes)) {
-    const entry = data.cases.find(entry => entry.slug === slug);
+    const entry = entries.find(entry => entry.slug === slug);
     assert.ok(entry, `Published original missing: ${slug}`);
     assert.notEqual(entry.promptKind, 'pagepop-recreation', `Original prompt relabeled: ${slug}`);
     assert.equal(createHash('sha256').update(entry.prompt).digest('hex'), expected, `Original prompt changed: ${slug}`);

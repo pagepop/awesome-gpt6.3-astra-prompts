@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "id": "gpt-6-3-astra",
+    "name": "GPT-6.3 Astra"
+  },
+  "cases": [
+    {
+      "slug": "astra63-unbuilt-empires",
+      "title": "Unbuilt Empires · Three worlds in 30 seconds",
+      "description": "A city hoists a sun, a whale passes a sea gate and a procession crosses a snowy pass. Three Blender scenes share a golden motif.",
+      "prompt": "Write a Blender Python sequence at 24 fps in three ten-second acts. Crane up with a brass sun above a market, glide behind a rowboat through a sea gate as a whale surfaces, then follow a torch up a snowy pass. Match-cut the sun, the reflection in the whale’s eye and a gold disc. Build procedural materials and a separate sound cue for each transition. Deliver editable scenes and a 720-frame preview.",
+      "promptKind": "pagepop-recreation",
+      "sourceOnly": true,
+      "videoUrl": "https://github.com/ashlikesai/unbuilt-empires/releases/download/v1.0.0/Unbuilt-Empires.mp4",
+      "coverUrl": "https://raw.githubusercontent.com/ashlikesai/unbuilt-empires/main/assets/preview-02-white-guest.jpg",
+      "source": {
+        "url": "https://github.com/ashlikesai/unbuilt-empires",
+        "authorName": "ashlikesai",
+        "authorUrl": "https://github.com/ashlikesai"
+      },
+      "locales": {
+        "en-US": {
+          "title": "Unbuilt Empires · Three worlds in 30 seconds",
+          "description": "A city hoists a sun, a whale passes a sea gate and a procession crosses a snowy pass. Three Blender scenes share a golden motif.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-unbuilt-empires",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "未建成的帝国 · 三十秒穿越三座世界",
+          "description": "市集上空升起太阳，鲸从水门旁游过，队伍踏上雪岭。三段 Blender 动画用金色圆形串起。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-unbuilt-empires",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "未建成的帝國 · 三十秒穿越三個世界",
+          "description": "市集上空升起太陽，鯨游過水門，隊伍踏上雪嶺。三段 Blender 動畫以金色圓形串聯。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-unbuilt-empires",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "未完の帝国 · 30秒で巡る三つの世界",
+          "description": "市場に昇る太陽、水門を横切る鯨、雪の峠の行列。金色の円が Blender の三幕をつなぐ。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-unbuilt-empires",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "미완의 제국 · 30초에 담은 세 세계",
+          "description": "시장 위로 떠오르는 태양, 수문을 지나는 고래, 눈길의 행렬을 금빛 원으로 연결한 Blender 단편.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-unbuilt-empires",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "Imperios imaginarios · Tres mundos en 30 segundos",
+          "description": "Una ciudad eleva un sol, una ballena cruza una compuerta y una comitiva sube un puerto nevado. Un círculo dorado une las escenas de Blender.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-unbuilt-empires",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "Empires imaginaires · Trois mondes en 30 secondes",
+          "description": "Une ville hisse un soleil, une baleine franchit une écluse et un cortège gravit un col enneigé. Un cercle doré relie les trois scènes Blender.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-unbuilt-empires",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "Ungebaute Reiche · Drei Welten in 30 Sekunden",
+          "description": "Eine Stadt hebt die Sonne, ein Wal passiert ein Tor und ein Zug überquert einen Schneepass. Ein goldener Kreis verbindet drei Blender-Szenen.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-unbuilt-empires",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "Impérios imaginários · Três mundos em 30 segundos",
+          "description": "Uma cidade ergue o sol, uma baleia atravessa uma comporta e uma comitiva sobe a serra nevada. Um círculo dourado une as cenas do Blender.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-unbuilt-empires",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-from-brief-to-video",
+      "title": "From Brief to Video · Editable type in motion",
+      "description": "Three title cards share a ten-second timeline. A small timing edit changes the cut without redrawing the artwork.",
+      "prompt": "Create a silent ten-second title sequence at 1280 × 720 and 30 fps. Draw “Write” stroke by stroke for three seconds, bounce a small shape across “Animate” for four, then turn it into a play icon beside “Export” for three. Store text, duration and motion in editable JSON. Render the MP4 locally and check the cuts at 3 and 7 seconds.",
+      "promptKind": "pagepop-recreation",
+      "sourceOnly": true,
+      "videoUrl": "https://raw.githubusercontent.com/AltanEsmer/Video-Gen/main/examples/from-brief-to-video.mp4",
+      "coverUrl": "https://raw.githubusercontent.com/AltanEsmer/Video-Gen/main/examples/first-cut.jpg",
+      "source": {
+        "url": "https://github.com/AltanEsmer/Video-Gen",
+        "authorName": "Altan Esmer",
+        "authorUrl": "https://github.com/AltanEsmer"
+      },
+      "locales": {
+        "en-US": {
+          "title": "From Brief to Video · Editable type in motion",
+          "description": "Three title cards share a ten-second timeline. A small timing edit changes the cut without redrawing the artwork.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-from-brief-to-video",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "从文案到视频 · 可编辑的文字动效",
+          "description": "三张标题卡共用一条十秒时间轴。修改时长即可调整剪辑节奏，图形无需重绘。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-from-brief-to-video",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "從文案到影片 · 可編輯的文字動態",
+          "description": "三張標題卡共用十秒時間軸。修改秒數就能調整剪接節奏，無須重畫圖形。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-from-brief-to-video",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "文章から映像へ · 編集できる文字の動き",
+          "description": "10秒のタイムラインに三つのタイトルを配置。図形を描き直さずに秒数でテンポを調整する。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-from-brief-to-video",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "기획에서 영상까지 · 편집 가능한 글자 모션",
+          "description": "10초 타임라인에 제목 세 개를 배치해 그림을 다시 그리지 않고 시간만 바꿔 리듬을 조절한다.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-from-brief-to-video",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "Del texto al vídeo · Tipografía en movimiento",
+          "description": "Tres títulos comparten diez segundos de animación. Ajustar la duración cambia el ritmo sin redibujar las formas.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-from-brief-to-video",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "Du texte à la vidéo · Titres en mouvement",
+          "description": "Trois titres se partagent dix secondes. Le réglage des durées suffit pour changer le rythme sans redessiner les formes.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-from-brief-to-video",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "Vom Text zum Video · Bewegte Schrift",
+          "description": "Drei Titel auf einer zehnsekündigen Zeitleiste. Ihre Dauer lässt sich ändern, ohne die Formen neu zu zeichnen.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-from-brief-to-video",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "Do texto ao vídeo · Tipografia em movimento",
+          "description": "Três títulos dividem dez segundos de animação. Mudar a duração altera o ritmo sem redesenhar as formas.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-from-brief-to-video",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    },
+    {
+      "slug": "astra63-end-of-the-corridor",
+      "title": "The End of the Corridor · A silent scare",
+      "description": "A continuous ten-second shot uses mist and failing lights to hide a figure. A sudden close-up of an eye breaks the rhythm. Contains a jump scare.",
+      "prompt": "Code one ten-second 3D tracking shot through a deserted corridor. Keep the lens fixed as lights go out one by one in the mist. Reveal a distant silhouette for a moment, pause in darkness, then fill the frame with a single eye. Render a silent 1080p preview. Check that the figure stays hidden until the intended reveal.",
+      "promptKind": "pagepop-recreation",
+      "sourceOnly": true,
+      "videoUrl": "https://raw.githubusercontent.com/noircpu/astra-ghost-corridor/release/media/ghost-corridor_silent.mp4",
+      "coverUrl": "https://raw.githubusercontent.com/noircpu/astra-ghost-corridor/release/media/contact-sheet.png",
+      "source": {
+        "url": "https://github.com/noircpu/astra-ghost-corridor",
+        "authorName": "noircpu",
+        "authorUrl": "https://github.com/noircpu"
+      },
+      "locales": {
+        "en-US": {
+          "title": "The End of the Corridor · A silent scare",
+          "description": "A continuous ten-second shot uses mist and failing lights to hide a figure. A sudden close-up of an eye breaks the rhythm. Contains a jump scare.",
+          "detailUrl": "https://www.pagepop.ai/use-cases/astra63-end-of-the-corridor",
+          "topicUrl": "https://www.pagepop.ai/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-CN": {
+          "title": "走廊尽头 · 无声惊吓镜头",
+          "description": "十秒长镜头里，雾气和逐盏熄灭的灯藏住人影。结尾突然切近眼睛，含突发惊吓画面。",
+          "detailUrl": "https://www.pagepop.ai/zh-cn/use-cases/astra63-end-of-the-corridor",
+          "topicUrl": "https://www.pagepop.ai/zh-cn/use-cases/models/gpt-6-3-astra"
+        },
+        "zh-TW": {
+          "title": "走廊盡頭 · 無聲驚嚇鏡頭",
+          "description": "十秒長鏡頭用霧氣和逐盞熄滅的燈光藏住人影。結尾有突然出現的眼睛特寫。",
+          "detailUrl": "https://www.pagepop.ai/zh-tw/use-cases/astra63-end-of-the-corridor",
+          "topicUrl": "https://www.pagepop.ai/zh-tw/use-cases/models/gpt-6-3-astra"
+        },
+        "ja-JP": {
+          "title": "廊下の突き当たり · 無音の恐怖",
+          "description": "霧と消えていく照明で人影を隠す10秒の長回し。突然の目のアップに注意。",
+          "detailUrl": "https://www.pagepop.ai/jp/use-cases/astra63-end-of-the-corridor",
+          "topicUrl": "https://www.pagepop.ai/jp/use-cases/models/gpt-6-3-astra"
+        },
+        "ko-KR": {
+          "title": "복도 끝 · 소리 없는 공포",
+          "description": "안개와 하나씩 꺼지는 조명으로 사람의 윤곽을 숨긴 10초 롱 테이크. 갑자기 눈이 크게 나타난다.",
+          "detailUrl": "https://www.pagepop.ai/ko/use-cases/astra63-end-of-the-corridor",
+          "topicUrl": "https://www.pagepop.ai/ko/use-cases/models/gpt-6-3-astra"
+        },
+        "es-ES": {
+          "title": "Al fondo del pasillo · Un susto en silencio",
+          "description": "La niebla y las luces ocultan una silueta en un plano de diez segundos. Advertencia de susto repentino con un ojo en primer plano.",
+          "detailUrl": "https://www.pagepop.ai/es/use-cases/astra63-end-of-the-corridor",
+          "topicUrl": "https://www.pagepop.ai/es/use-cases/models/gpt-6-3-astra"
+        },
+        "fr-FR": {
+          "title": "Au bout du couloir · Frayeur silencieuse",
+          "description": "La brume et les lampes qui s’éteignent cachent une silhouette pendant ce plan de dix secondes. Attention au gros plan soudain sur un œil.",
+          "detailUrl": "https://www.pagepop.ai/fr/use-cases/astra63-end-of-the-corridor",
+          "topicUrl": "https://www.pagepop.ai/fr/use-cases/models/gpt-6-3-astra"
+        },
+        "de-DE": {
+          "title": "Am Ende des Flurs · Stummer Schreck",
+          "description": "Nebel und erlöschende Lampen verbergen eine Gestalt in einer zehnsekündigen Einstellung. Achtung, plötzlich erscheint ein Auge in Großaufnahme.",
+          "detailUrl": "https://www.pagepop.ai/de/use-cases/astra63-end-of-the-corridor",
+          "topicUrl": "https://www.pagepop.ai/de/use-cases/models/gpt-6-3-astra"
+        },
+        "pt-BR": {
+          "title": "No fim do corredor · Susto em silêncio",
+          "description": "A névoa e as luzes que se apagam escondem uma silhueta neste plano de dez segundos. Atenção ao susto com um olho em primeiro plano.",
+          "detailUrl": "https://www.pagepop.ai/pt-br/use-cases/astra63-end-of-the-corridor",
+          "topicUrl": "https://www.pagepop.ai/pt-br/use-cases/models/gpt-6-3-astra"
+        }
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-<!-- Generated from data/cases.json. -->
+<!-- Generated from data/reference-projects.json. -->
 
 # The End of the Corridor · A silent scare
 

@@ -154,7 +154,7 @@ test('renders nine localized indexes, six linked previews and fourteen complete 
 });
 
 test('source-only entries use their own project without publishing pending PagePop routes', () => {
-  const data = validateData(JSON.parse(readFileSync(new URL('../data/cases.json', import.meta.url), 'utf8')));
+  const data = validateData(JSON.parse(readFileSync(new URL('../data/reference-projects.json', import.meta.url), 'utf8')));
   const files = renderFiles(data);
   for (const entry of data.cases.filter(item => item.sourceOnly)) {
     const doc = files.get(`prompts/${entry.slug}.md`)!;
@@ -165,4 +165,17 @@ test('source-only entries use their own project without publishing pending PageP
     }
     assert.throws(() => validateData({...data, cases: [{...entry, source: {...entry.source, authorUrl: 'https://github.com/other'}}]}));
   }
+});
+
+test('the collection links to published pages and preserves separate reference documents', () => {
+  const active = validateData(JSON.parse(readFileSync(new URL('../data/cases.json', import.meta.url), 'utf8')));
+  const references = validateData(JSON.parse(readFileSync(new URL('../data/reference-projects.json', import.meta.url), 'utf8')));
+  const files = renderFiles(active, references);
+  const index = files.get('README.md')!;
+  assert.ok(active.cases.every(item => !item.sourceOnly && index.includes(item.locales['en-US'].detailUrl)));
+  for (const ref of references.cases) {
+    assert.ok(ref.sourceOnly && !index.includes(ref.source.url));
+    assert.ok(files.get('prompts/' + ref.slug + '.md')!.includes(ref.source.url));
+  }
+  assert.throws(() => renderFiles(active, active), /Invalid or duplicate/);
 });

@@ -1,4 +1,4 @@
-<!-- Generated from data/cases.json. -->
+<!-- Generated from data/reference-projects.json. -->
 
 # From Brief to Video · Editable type in motion
 

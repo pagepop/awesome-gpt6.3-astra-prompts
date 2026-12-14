@@ -1,4 +1,4 @@
-<!-- Generated from data/cases.json. -->
+<!-- Generated from data/reference-projects.json. -->
 
 # Unbuilt Empires · Three worlds in 30 seconds
 

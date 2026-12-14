@@ -5,7 +5,8 @@ import { validateData } from './catalog.ts';
 import { renderFiles } from './render.ts';
 
 const data = validateData(JSON.parse(await readFile(new URL('../data/cases.json', import.meta.url), 'utf8')));
-for (const [name, content] of renderFiles(data)) {
+const references = validateData(JSON.parse(await readFile(new URL('../data/reference-projects.json', import.meta.url), 'utf8')));
+for (const [name, content] of renderFiles(data, references)) {
   const path = fileURLToPath(new URL(`../${name}`, import.meta.url));
   await mkdir(dirname(path), { recursive: true });
   await writeFile(path, content);
